@@ -1,0 +1,22 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+
+
+npx playwright test --headed --project=chrome tests/Rahultest1.spec.ts
+npx playwright test --headed --project=chrome tests/test-4.spec.ts
+npx playwright test --headed --project=chrome tests/walmarttest1.spec.ts
+npx playwright test --headed --ui --project=chrome tests/walmarttest1.spec.ts
+
+Walmart
+1- Open the brower and enter the url 'https://www.walmart.com'
+2- Go to Department and click the dropdown
+3- Now go to Halloween and hover over it
+4- Now in Right all Halloween dropdown will open 
+5- Got to Decor and click it
+6- it should open new page and take to next page
